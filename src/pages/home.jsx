@@ -36,7 +36,7 @@ const Home = () => {
 
           <div className="md:w-[50%] w-full">
             <img
-              src="https://koppoh.com/img/main-image.f60e81bb.png"
+              src="https://koppoh.ng/img/main-image.f60e81bb.png"
               className="md:float-right"
               alt=""
             />
@@ -85,7 +85,7 @@ const Home = () => {
             <MdArrowRightAlt className="text-xl" />
           </p>
           <img
-            src="https://koppoh.com/img/smart-connect-pic.87f00e6a.svg"
+            src="https://koppoh.ng/img/smart-connect-pic.87f00e6a.svg"
             alt=""
             className="absolute right-0 bottom-0 w-68"
           />
@@ -130,7 +130,7 @@ const Home = () => {
             <MdArrowRightAlt className="text-xl" />
           </p> */}
           <img
-            src="https://koppoh.com/img/smart-connect-pic.87f00e6a.svg"
+            src="https://koppoh.ng/img/guided-application-pic.b84bcb89.svg"
             alt=""
             className="absolute left-0 bottom-0 w-68"
           />
